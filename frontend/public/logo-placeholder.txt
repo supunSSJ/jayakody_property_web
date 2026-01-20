@@ -1,0 +1,11 @@
+Please add your logo image file here:
+- File name: logo.png
+- Recommended size: 200x50px or similar aspect ratio
+- Format: PNG with transparent background (preferred) or JPG
+- Location: frontend/public/logo.png
+
+The logo will automatically appear in the navigation bar.
+If the logo file is not found, a fallback "J" icon will be displayed.
+
+
+
